@@ -3,5 +3,5 @@ cd verificador-registrobr
 git init -b main
 git add .
 git commit -m "Primeira versão do verificador de nomes"
-git remote add origin https://github.com/SEU-USUARIO/verificador-registrobr.git
+git remote add origin https://github.com/FEBLU40/verificador-registrobr.git
 git push -u origin main
